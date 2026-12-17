@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-const wa="https://wa.me/919810859162";
+import MoringaOrder from "../components/MoringaOrder";
 const facts=[
  ["What does it taste like?","When mixed in small amounts into familiar recipes like dal, raita, paratha or chaas, the flavour is usually subtle and may not be noticeable. Taken plain with water, it has a naturally earthy, leafy taste. Start with a small amount and adjust to your preference."],
  ["How should I store it?","Keep in a cool, dry place away from sunlight. Close the pouch tightly after each use."],
@@ -27,7 +27,7 @@ export default function MoringaDetail(){
  <p className="bg-[#e7f5d9] rounded-2xl p-4 mt-5 text-sm"><b>Members get discounts.</b> Message us to join. <b>Bulk orders:</b> pricing depends on quantity.</p>
  <div className="grid grid-cols-2 gap-3 text-sm mt-6"><p><b>Ingredient:</b> moringa leaf powder</p><p><b>Net quantity:</b> 100 g</p></div>
  <div className="mt-6 text-[#35583d]"><p className="leading-7">Want to know more about your pouch? Enter its batch number on our Quality page to check published reports when available, and learn how we approach sourcing and documentation. Visit the <Link to="/quality" className="font-semibold underline text-[#17442f] hover:text-[#3c7834]">Quality page</Link>.</p></div>
- <p className="mt-4 text-sm leading-6 text-[#35583d]">Ordering on WhatsApp: message us to confirm stock, delivery charges, payment details and dispatch estimates before paying. Ask us about any ingredient or batch questions first.</p><div className="flex flex-wrap gap-3 mt-7"><a className="bg-[#87c936] rounded-xl px-6 py-4 font-semibold" href={wa+"?text="+encodeURIComponent("Hello, I would like to order Moringa Leaf Powder 100 g.")} target="_blank" rel="noreferrer">Order on WhatsApp</a><Link to="/bulk-orders" className="border-2 border-[#87c936] rounded-xl px-6 py-4 font-semibold">Bulk enquiry</Link></div></div>
+ <p className="mt-4 text-sm leading-6 text-[#35583d]">Ordering on WhatsApp: message us to confirm stock, delivery charges, payment details and dispatch estimates before paying. Ask us about any ingredient or batch questions first.</p><MoringaOrder/><div className="flex flex-wrap gap-3 mt-4"><Link to="/bulk-orders" className="border-2 border-[#87c936] rounded-xl px-6 py-4 font-semibold">Bulk enquiry</Link></div></div>
  </section>
  <section className="max-w-4xl mx-auto px-5 py-14 text-[#17442f]">
  <h2 className="text-3xl font-bold">About Moringa Leaf Powder</h2>

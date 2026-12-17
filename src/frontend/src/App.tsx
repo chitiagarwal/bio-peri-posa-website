@@ -22,6 +22,7 @@ import AshwagandhaDetail from "./pages/AshwagandhaDetail";
 import Recipes from "./pages/Recipes";
 import QualityReports from "./pages/QualityReports";
 import QualityAdmin from "./pages/QualityAdmin";
+import ReferralAdmin from "./pages/ReferralAdmin";
 import WhyChooseUs from "./pages/WhyChooseUs";
 
 function PageLayout() {
@@ -90,7 +91,10 @@ const leadershipRoute = createRoute({
 const qualityRoute = createRoute({getParentRoute:()=>rootRoute,path:"/quality",component:QualityReports});
 const qualityAdminRoute = createRoute({getParentRoute:()=>rootRoute,path:"/quality-admin",component:QualityAdmin});
 
+const referralAdminRoute = createRoute({getParentRoute:()=>rootRoute,path:"/referral-admin",component:ReferralAdmin});
+
 const routeTree = rootRoute.addChildren([
+  referralAdminRoute,
   qualityRoute,
   qualityAdminRoute,
   indexRoute,
