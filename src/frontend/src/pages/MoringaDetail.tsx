@@ -23,7 +23,7 @@ export default function MoringaDetail(){
  </div>
  </div>
  <div><h1 className="text-4xl md:text-6xl font-bold leading-tight">Organic Moringa Leaf Powder</h1><p className="text-lg mt-4">सहजन / Drumstick · <i>Moringa oleifera</i></p>
- <p className="text-4xl font-bold mt-7">₹289 <span className="text-sm font-normal">100 g pouch, including taxes</span></p>
+ <p className="text-4xl font-bold mt-7">₹300 <span className="text-sm font-normal">100 g pouch, including taxes</span></p>
  <p className="bg-[#e7f5d9] rounded-2xl p-4 mt-5 text-sm"><b>Members get discounts.</b> Message us to join. <b>Bulk orders:</b> pricing depends on quantity.</p>
  <div className="grid grid-cols-2 gap-3 text-sm mt-6"><p><b>Ingredient:</b> moringa leaf powder</p><p><b>Net quantity:</b> 100 g</p></div>
  <div className="mt-6 text-[#35583d]"><p className="leading-7">Want to know more about your pouch? Enter its batch number on our Quality page to check published reports when available, and learn how we approach sourcing and documentation. Visit the <Link to="/quality" className="font-semibold underline text-[#17442f] hover:text-[#3c7834]">Quality page</Link>.</p></div>
